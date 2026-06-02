@@ -1,0 +1,5 @@
+__pycache__/
+scripts/__pycache__/
+data/paper_brief_state.json
+reports/*
+!reports/.gitkeep
